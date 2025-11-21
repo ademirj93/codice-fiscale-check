@@ -1,0 +1,12 @@
+{
+  "name": "codice-fiscale-check",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Validate an Italian codice fiscale: structure, check character, and the birth date and sex it encodes.",
+  "scripts": {
+    "test": "node --test",
+    "start": "python -m http.server 8000"
+  },
+  "license": "MIT"
+}
